@@ -54,8 +54,8 @@ If something is missing, the app tells you what it is and how to fix it. You can
 
 ## If something does not work
 
-- **Windows shows a warning:** the app isn't signed. Choose *More info > Run anyway*.
-- **Nothing happens at all:** Windows 11 *Smart App Control* blocks every unsigned app. Check *Windows Security > App & browser control > Smart App Control settings*. The app only runs while it is off. Turning it off lowers Windows' protection, so that's your call.
+- **Windows shows a warning:** the app isn't signed. Click *Run*, or *More info > Run anyway* if the window is blue.
+- **Nothing happens at all:** Windows 11 *Smart App Control* can block unsigned apps. Check *Windows Security > App & browser control > Smart App Control settings*. If it is on, the app can't run. Turning it off lowers Windows' protection, so that's your call.
 - **A dark, slightly offset shadow behind things:** Link sends transparency at a low resolution. Double-click **`Optional - Fix dark edges.cmd`** and restart your PC. It changes one Link setting for your Windows user, and you can undo it the same way.
 - **Feeling dizzy?** Take off the headset. The flight is intense, playing seated helps.
 - **Anything else:** [open an issue](../../issues/new) or write to **contact@aether-xr.com**.
