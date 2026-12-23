@@ -67,6 +67,4 @@ If something is missing, the app tells you what it is and how to fix it. You can
 - Saturn: NASA
 - Sound effects: Sonniss GDC Game Audio Bundle
 
-If you post a video of it, please credit Kevin MacLeod for the music.
-
-Made by [AETHER](https://www.youtube.com/@AE.T.HE.R). Not affiliated with or endorsed by Meta or NASA.
+Made by AETHER: [YouTube](https://www.youtube.com/@AE.T.HE.R) · [Instagram](https://www.instagram.com/ae.t.he.r/). Not affiliated with or endorsed by Meta or NASA.
